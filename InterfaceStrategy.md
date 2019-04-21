@@ -1,6 +1,4 @@
-👋 Hi Jordan!
-
-Just like in [Teaching Strategy: C# Classes](https://www.stevebrownlee.com/teaching-strategy-c-classes/), I start students off with a lightning exercise which eventually ends with problem, a conundrum, a puzzling vexation.
+Just like in [Teaching Strategy: C# Classes](ClassStrategy), I start students off with a lightning exercise which eventually ends with problem, a conundrum, a puzzling vexation.
 
 For this lesson, I start by telling the students that the end goal of this series of lightning exercises is to build a basic implementation of a flower shop that makes arrangements of flowers for two occassions: Mother's Day and birthdays.
 
