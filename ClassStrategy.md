@@ -1,5 +1,3 @@
-👋 Hi Jordan!
-
 In the first couple years, I taught concepts to students and then coached them as they struggled to understand them. Since then, I've been slowly evolving to a process where I take previous knowledge and help them [transfer](https://en.wikipedia.org/wiki/Transfer_of_learning) it to a new concept. I then immediately lead them to reach the limits of their knowledge and then show how the problem can be solved. I'll give you an example.
 
 ## How It Used To Be Done
