@@ -1,2 +1,2 @@
-[Introduction to Classes](ClassStrategy)
-[Introduction to Intefaces](InterfaceStrategy)
+* [Introduction to Classes](ClassStrategy)
+* [Introduction to Intefaces](InterfaceStrategy)
