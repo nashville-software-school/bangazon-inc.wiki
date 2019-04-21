@@ -112,7 +112,7 @@ public class DragonsBreath : IBirthdayFlower {
 
 > **Note:** Make sure you show them what happens when you delete the required property on one of the classes and then hover over te red squiggle to show the exception.
 
-![interface-not-implemented](/content/images/2019/04/interface-not-implemented.png)
+![](https://www.stevebrownlee.com/content/images/2019/04/interface-not-implemented.png)
 
 ### Making the Arrangements
 
